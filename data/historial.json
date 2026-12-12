@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "12/12/2026",
+    "emision": "8037",
+    "revista": "Revista Matutina TI",
+    "operador": "TI5LJR",
+    "nombreOp": "Leonel Jimenez",
+    "totalEstaciones": 36,
+    "duracion": "1h 42min",
+    "tempProm": "22.9",
+    "masLejano": {
+      "indicativo": "HP2JOD",
+      "nombre": "JOSE DURAN",
+      "dist": 481,
+      "grilla": "FJ09BI"
+    },
+    "zonaActiva": [
+      "EJ79",
+      15
+    ],
+    "timestamp": "2026-12-12T15:18:25.787Z"
+  },
+  {
     "fecha": "10/12/2026",
     "emision": "05770",
     "revista": "10_05770_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
