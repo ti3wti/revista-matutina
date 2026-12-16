@@ -1,6 +1,27 @@
 [
   {
     "fecha": "16/12/2026",
+    "emision": "05776",
+    "revista": "16_05776_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
+    "operador": "TI2GC",
+    "nombreOp": "GUILLERMO CENTENO HERNANDEZ",
+    "totalEstaciones": 26,
+    "duracion": "1h 25min",
+    "tempProm": "21.5",
+    "masLejano": {
+      "indicativo": "KD2RV",
+      "nombre": "RAFAEL VARGAS",
+      "dist": 3514,
+      "grilla": "FN20NK"
+    },
+    "zonaActiva": [
+      "EK70",
+      6
+    ],
+    "timestamp": "2026-12-16T23:28:41.650Z"
+  },
+  {
+    "fecha": "16/12/2026",
     "emision": "8041",
     "revista": "Revista Matutina TI",
     "operador": "TI2CVJ",
