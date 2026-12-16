@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "16/12/2026",
+    "emision": "8041",
+    "revista": "Revista Matutina TI",
+    "operador": "TI2CVJ",
+    "nombreOp": "CARLOS VINDAS",
+    "totalEstaciones": 36,
+    "duracion": "1h 44min",
+    "tempProm": "22.0",
+    "masLejano": {
+      "indicativo": "TG9SRP",
+      "nombre": "SIGRIDO",
+      "dist": 872,
+      "grilla": "EK44SQ"
+    },
+    "zonaActiva": [
+      "EJ79",
+      14
+    ],
+    "timestamp": "2026-12-16T14:19:01.006Z"
+  },
+  {
     "fecha": "15/12/2026",
     "emision": "05775",
     "revista": "15_05775_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
