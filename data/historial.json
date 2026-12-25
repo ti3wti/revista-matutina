@@ -1,6 +1,27 @@
 [
   {
     "fecha": "24/12/2026",
+    "emision": "05784",
+    "revista": "24_05784_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
+    "operador": "TI2GC",
+    "nombreOp": "GUILLERMO CENTENO HERNANDEZ",
+    "totalEstaciones": 16,
+    "duracion": "2h 18min",
+    "tempProm": "23.1",
+    "masLejano": {
+      "indicativo": "CM8SS",
+      "nombre": "JOSE LUIS FERNANDEZ",
+      "dist": 1458,
+      "grilla": "EL92ET"
+    },
+    "zonaActiva": [
+      "EK70",
+      5
+    ],
+    "timestamp": "2026-12-25T00:22:35.836Z"
+  },
+  {
+    "fecha": "24/12/2026",
     "emision": "05783",
     "revista": "23_005783_RUEDA DE ORO_TI5RHB_HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
     "operador": "TI3AGM",
