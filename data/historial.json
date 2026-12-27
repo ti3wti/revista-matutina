@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "27/12/2026",
+    "emision": "05787",
+    "revista": "27_05787_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
+    "operador": "TI2GC",
+    "nombreOp": "GUILLERMO CENTENO HERNANDEZ",
+    "totalEstaciones": 20,
+    "duracion": "1h 31min",
+    "tempProm": "21.1",
+    "masLejano": {
+      "indicativo": "KE4PED",
+      "nombre": "RAMÓN CONCEPCIÓN",
+      "dist": 1817,
+      "grilla": "EL95UU"
+    },
+    "zonaActiva": [
+      "EK70",
+      5
+    ],
+    "timestamp": "2026-12-27T23:33:47.686Z"
+  },
+  {
     "fecha": "25/12/2026",
     "emision": "05785",
     "revista": "25_05785_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
