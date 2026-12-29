@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "29/12/2026",
+    "emision": "05788",
+    "revista": "28_005788_RUEDA DE ORO_TI5RHB_HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
+    "operador": "TI3AGM",
+    "nombreOp": "MARCO GONZALEZ",
+    "totalEstaciones": 18,
+    "duracion": "14min 39s",
+    "tempProm": "24.5",
+    "masLejano": {
+      "indicativo": "CM8SS",
+      "nombre": "JOSE LUIS FERNANDEZ",
+      "dist": 1465,
+      "grilla": "EL92ET"
+    },
+    "zonaActiva": [
+      "EK70",
+      7
+    ],
+    "timestamp": "2026-12-29T19:31:19.123Z"
+  },
+  {
     "fecha": "27/12/2026",
     "emision": "05787",
     "revista": "27_05787_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
