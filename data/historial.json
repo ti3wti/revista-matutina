@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "30/12/2026",
+    "emision": "8055",
+    "revista": "Revista Matutina TI",
+    "operador": "TI2CVJ",
+    "nombreOp": "CARLOS VINDAS",
+    "totalEstaciones": 31,
+    "duracion": "1h 47min",
+    "tempProm": "21.2",
+    "masLejano": {
+      "indicativo": "HP2JOD",
+      "nombre": "JOSE DURAN",
+      "dist": 462,
+      "grilla": "FJ09BI"
+    },
+    "zonaActiva": [
+      "EJ79",
+      12
+    ],
+    "timestamp": "2026-12-30T14:21:22.761Z"
+  },
+  {
     "fecha": "29/12/2026",
     "emision": "05788",
     "revista": "28_005788_RUEDA DE ORO_TI5RHB_HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
