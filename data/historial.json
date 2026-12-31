@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "31/12/2026",
+    "emision": "8056",
+    "revista": "Revista Matutina TI",
+    "operador": "TI4FBL",
+    "nombreOp": "FABIO MONTOYA",
+    "totalEstaciones": 30,
+    "duracion": "1h 35min",
+    "tempProm": "22.1",
+    "masLejano": {
+      "indicativo": "HP2JOD",
+      "nombre": "JOSE DURAN",
+      "dist": 471,
+      "grilla": "FJ09BI"
+    },
+    "zonaActiva": [
+      "EJ79",
+      13
+    ],
+    "timestamp": "2026-12-31T14:10:30.798Z"
+  },
+  {
     "fecha": "30/12/2026",
     "emision": "05790",
     "revista": "30_05790_RUEDA DE ORO_TI5RHB_ HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
