@@ -1,5 +1,26 @@
 [
   {
+    "fecha": "1/1/2027",
+    "emision": "05791",
+    "revista": "31_005791_RUEDA DE ORO_TI5RHB_HORA UTC:22 A 23:15_FRECUENCIA 7130 MHZ_TI3OMY",
+    "operador": "TI3AGM",
+    "nombreOp": "MARCO GONZALEZ",
+    "totalEstaciones": 27,
+    "duracion": "11min 15s",
+    "tempProm": "18.9",
+    "masLejano": {
+      "indicativo": "CO8KBP",
+      "nombre": "LUIS ENRIQUE",
+      "dist": 1519,
+      "grilla": "FL20KN"
+    },
+    "zonaActiva": [
+      "EK70",
+      9
+    ],
+    "timestamp": "2027-01-02T00:52:44.679Z"
+  },
+  {
     "fecha": "31/12/2026",
     "emision": "8056",
     "revista": "Revista Matutina TI",
